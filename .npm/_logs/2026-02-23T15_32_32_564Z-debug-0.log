@@ -1,0 +1,18 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@10.8.2
+2 info using node@v18.20.8
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/ubuntu/cloudcart/frontend/.npmrc
+5 silly config load:file:/home/ubuntu/.npmrc
+6 silly config load:file:/usr/etc/npmrc
+7 verbose title npm config list
+8 verbose argv "config" "list"
+9 verbose logfile logs-max:10 dir:/home/ubuntu/.npm/_logs/2026-02-23T15_32_32_564Z-
+10 verbose logfile /home/ubuntu/.npm/_logs/2026-02-23T15_32_32_564Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose cwd /home/ubuntu/cloudcart/frontend
+13 verbose os Linux 6.14.0-1018-aws
+14 verbose node v18.20.8
+15 verbose npm  v10.8.2
+16 verbose exit 0
+17 info ok
